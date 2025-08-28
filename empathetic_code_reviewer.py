@@ -351,6 +351,7 @@ Return only the improved code with minimal explanatory comments:"""
                 print(f"⚠️  Error generating explanation: {e}")
                 report += f"**🧠 The 'Why':**  \nThis improvement follows software engineering best practices for maintainability and readability.\n\n"
 
+
             # Generate AI-powered code improvement
             try:
                 code_improvement = self.generate_code_improvement_with_ai(comment, code_snippet, review_type)
@@ -358,9 +359,10 @@ Return only the improved code with minimal explanatory comments:"""
                 print(f"⚠️  Error generating code improvement: {e}")
                 code_improvement = self._generate_manual_code_improvement(comment, code_snippet, review_type)
 
+            # Show improved code
             report += f"**🔧 Suggested Improvement:**\n```python\n{code_improvement}\n```\n\n"
 
-            # Show code diff
+            # Show code diff (real before/after)
             report += f"**📝 Code Diff:**\n{generate_code_diff(code_snippet, code_improvement)}\n\n"
 
             # Add plain English summary
