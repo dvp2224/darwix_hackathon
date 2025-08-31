@@ -145,7 +145,7 @@ See `empathetic_review_report.md` for a sample Markdown report, including:
 
 ---
 
-## 🏆 Hackathon & Evaluation
+## 🏆Evaluation
 - **Functionality:** Handles all required input/output and edge cases.
 - **AI Output Quality:** Sophisticated prompt engineering for nuanced, context-aware feedback.
 - **Code Quality:** Modular, well-documented, and easy to extend.
