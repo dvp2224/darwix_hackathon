@@ -137,6 +137,8 @@ See `empathetic_review_report.md` for a sample Markdown report, including:
 - **Batch and JSON output supported**
 
 ---
+<img width="970" height="334" alt="image" src="https://github.com/user-attachments/assets/c3738dcc-e747-455d-96d1-18b0ace0e170" />
+
 
 ## 💡 Customization & Extensibility
 - Add new review types, resources, or output formats by editing `empathetic_enhancements.py`.
